@@ -6,8 +6,8 @@ v10在1036版本之后增加了多语言的支持，方便更多全球友人使�
 ==语言包结构=
 │─application/ 
 │ ├─lang/ 公共语言包
-│ ├──zh-cn.php
-│ ├──zh-tw.php
+│ ├──zh-cn.php  简体中文
+│ ├──zh-tw.php  繁体中文
 │─…
 │ ├─admin/lang/ admin模块自定义语言包
 │ ├──zh-cn.php
