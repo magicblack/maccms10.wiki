@@ -12,7 +12,7 @@
 \application\extra\vodplayer.php
 \application\extra\voddowner.php
 
-2，检查以下目录搜索 *.php ，删除所有
+2，检查以下目录搜索 *.php ，删除所有;并检查模板文件内是否有<?php或{php代码段删除。 
 \static\
 \template\
 \upload\
