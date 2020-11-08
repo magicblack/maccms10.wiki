@@ -3,7 +3,7 @@
 
 黑客入侵后可能在数据库挂js，可能在网站目录任何角落留下php后门，用以下方法可以快速清理干净php后门，不用一个一个文件去分析。
 
-1，备份原网站配置文件
+1，备份原网站配置文件 ，并检查里边是否有后门代码，正常情况下<?php内是一个return array返回数组，如果还有其他<?php块就是后门。
 \application\database.php
 \application\route.php
 \application\extra\maccms.php
@@ -11,6 +11,7 @@
 \application\extra\timming.php
 \application\extra\vodplayer.php
 \application\extra\voddowner.php
+\application\extra\vodserver.php
 
 2，检查以下目录搜索 *.php ，删除所有;并检查模板文件内是否有<?php或{php代码段删除。 
 \static\
