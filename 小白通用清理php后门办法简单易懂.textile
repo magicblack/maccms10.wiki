@@ -27,7 +27,7 @@
 \vendor\
 \说明文档\
 \admin.php 自定义后台入口文件
-\api.php
+\api.php 自定义api入口文件
 \index.php
 \install.php
 
