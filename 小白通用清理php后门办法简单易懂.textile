@@ -14,18 +14,18 @@
 \application\extra\vodserver.php
 
 2，检查以下目录搜索 *.php ，删除所有;并检查模板文件内是否有<?php或{php代码段删除。 
-\static\
 \template\
 \upload\
-\说明文档\
 
 3，删除原有目录及所有文件，并下载最新程序包，覆盖
 \addons\
 \application\
 \extend\
+\static\
 \runtime\
 \thinkphp\
 \vendor\
+\说明文档\
 \api.php
 \index.php
 \install.php
