@@ -26,6 +26,7 @@
 \thinkphp\
 \vendor\
 \说明文档\
+\admin.php 自定义后台入口文件
 \api.php
 \index.php
 \install.php
