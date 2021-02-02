@@ -10,4 +10,5 @@
 想了解更多内容，请点击右侧菜单进入查看详情。
 
 ## 特别推荐：
-[又拍云：提供高速云存储、CDN加速、HTTPS等服务！](https://www.upyun.com/?maccms)
+
+<a href="https://www.upyun.com/?maccms" target="_blank">又拍云：提供云存储、CDN加速、HTTPS等服务</a>
