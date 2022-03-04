@@ -57,13 +57,15 @@ RE:下载完整安装包，复制application/route.php 替换到网站里，就�
 -
 -
 12，nginx下除了首页其他都是404怎么办？修改一下伪静态规则，一般都可以解决了。 如果修改了后台文件入口admin.php，则改为对应的文件名。
+```
  if (!-e $request_filename) {
         rewrite ^/index.php(.*)$ /index.php?s=$1 last;
         rewrite ^/admin.php(.*)$ /admin.php?s=$1 last;
         rewrite ^/api.php(.*)$ /api.php?s=$1 last;
         rewrite ^(.*)$ /index.php?s=$1 last;
         break;
-        }
+ }
+```
 -
 -
 13,为什么无法在线播放?
